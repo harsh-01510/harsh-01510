@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="220" viewBox="0 0 340 220" role="img" aria-label="Most Used Languages">
+  <style>
+    .t { fill: #58a6ff; font-size: 18px; font-weight: 600; }
+    .l { fill: #c9d1d9; font-size: 14px; }
+    .v { fill: #c9d1d9; font-size: 14px; font-weight: 700; }
+    .m { fill: #8b949e; font-size: 12px; }
+    .row { opacity: 0; animation: in .5s ease-out forwards; }
+    @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+  <rect x="0.5" y="0.5" rx="8" width="339" height="219" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">
+    <text x="25" y="35" class="t">Most Used Languages</text>
+    <mask id="m"><rect x="25" y="52" width="290" height="10" rx="5" fill="#fff"/></mask>
+    <rect mask="url(#m)" x="25.0" y="52" width="272.1" height="10" fill="#A97BFF"/>
+    <rect mask="url(#m)" x="297.1" y="52" width="17.9" height="10" fill="#3572A5"/>
+    <g class="row" style="animation-delay:0ms" transform="translate(25,92)"><circle cx="5" cy="-5" r="5" fill="#A97BFF"/><text x="16" y="0" class="l">Kotlin</text><text x="140" y="0" text-anchor="end" class="m">93.8%</text></g>
+    <g class="row" style="animation-delay:150ms" transform="translate(175,92)"><circle cx="5" cy="-5" r="5" fill="#3572A5"/><text x="16" y="0" class="l">Python</text><text x="140" y="0" text-anchor="end" class="m">6.2%</text></g>
+  </g>
+</svg>
