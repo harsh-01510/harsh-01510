@@ -11,9 +11,7 @@
   <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif">
     <text x="25" y="35" class="t">Most Used Languages</text>
     <mask id="m"><rect x="25" y="52" width="290" height="10" rx="5" fill="#fff"/></mask>
-    <rect mask="url(#m)" x="25.0" y="52" width="272.1" height="10" fill="#A97BFF"/>
-    <rect mask="url(#m)" x="297.1" y="52" width="17.9" height="10" fill="#3572A5"/>
-    <g class="row" style="animation-delay:0ms" transform="translate(25,92)"><circle cx="5" cy="-5" r="5" fill="#A97BFF"/><text x="16" y="0" class="l">Kotlin</text><text x="140" y="0" text-anchor="end" class="m">93.8%</text></g>
-    <g class="row" style="animation-delay:150ms" transform="translate(175,92)"><circle cx="5" cy="-5" r="5" fill="#3572A5"/><text x="16" y="0" class="l">Python</text><text x="140" y="0" text-anchor="end" class="m">6.2%</text></g>
+    <rect mask="url(#m)" x="25.0" y="52" width="290.0" height="10" fill="#A97BFF"/>
+    <g class="row" style="animation-delay:0ms" transform="translate(25,92)"><circle cx="5" cy="-5" r="5" fill="#A97BFF"/><text x="16" y="0" class="l">Kotlin</text><text x="140" y="0" text-anchor="end" class="m">100.0%</text></g>
   </g>
 </svg>
