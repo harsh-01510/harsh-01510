@@ -44,8 +44,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harsh-01510&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-01510&layout=compact&theme=github_dark&hide_border=true" alt="top languages" />
+  <img height="180" src="./assets/stats.svg" alt="GitHub stats" />
+  <img height="180" src="./assets/top-langs.svg" alt="Most used languages" />
 </p>
 
 <p align="center">
