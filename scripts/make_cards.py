@@ -23,6 +23,7 @@ query($login: String!) {
                  orderBy: {field: PUSHED_AT, direction: DESC}) {
       totalCount
       nodes {
+        name
         stargazerCount
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
@@ -46,6 +47,8 @@ def fetch(login, token):
     cc = u["contributionsCollection"]
     langs = {}
     for repo in u["repositories"]["nodes"]:
+        if repo["name"].lower() == u["login"].lower():
+            continue  # skip this profile repo (its card script is not "your" code)
         for e in repo["languages"]["edges"]:
             n = e["node"]["name"]
             size, color = langs.get(n, (0, e["node"]["color"] or "#8b949e"))
